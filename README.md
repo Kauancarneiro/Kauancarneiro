@@ -13,7 +13,7 @@
 
 - 💼 Desenvolvo sistemas de gestão, painéis administrativos e aplicativos para empresas
 - 🔧 Atualmente construindo o **Acionei**, plataforma que conecta clientes a oficinas e guinchos próximos
-- 🏥 Desenvolvo também um sistema para clínica de terapia, com integração ao Google Agenda
+- 🏥 Desenvolvo o **Evolux Prime**, sistema para clínicas de terapia integrado ao Google Agenda
 - 🐳 Ambiente de trabalho: Linux (WSL/Ubuntu), Docker, VPS e deploy próprio
 - 📫 Aberto a projetos freelance — fale comigo pelos links acima
 
@@ -33,8 +33,9 @@
 | Projeto | Descrição | Stack |
 |---|---|---|
 | **Acionei** | Plataforma para encontrar oficinas e guinchos próximos, com pagamentos integrados | `stack aqui` |
-| **Clínica Terapia** | Agenda de consultas com integração ao Google Agenda | `stack aqui` |
-| **Evolux Prime** | Sistema web em produção — [evoluxprime.com.br](https://evoluxprime.com.br) | `stack aqui` |
+| **Evolux Prime** | Sistema para clínicas de terapia, com agenda de consultas integrada ao Google Agenda — [evoluxprime.com.br](https://evoluxprime.com.br) | `stack aqui` |
+| **Automação de Leads** | Sistema que automatiza a captação e o acompanhamento de leads | `stack aqui` |
+| **Fotos Profissionais IA** | Gera fotos profissionais a partir de fotos comuns usando inteligência artificial | `stack aqui` |
 | **Controle de Estoque** | Sistema de estoque para loja de materiais de construção | `stack aqui` |
 
 ---
