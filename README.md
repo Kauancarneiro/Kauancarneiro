@@ -1,16 +1,51 @@
-## Hi there 👋
+<h1 align="center">Olá, eu sou o Kauã 👋</h1>
+<p align="center">Desenvolvedor full stack · PHP, React, Node.js & TypeScript · criando sistemas web que resolvem problemas reais de negócio</p>
 
-<!--
-**Kauancarneiro/Kauancarneiro** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <a href="https://www.linkedin.com/in/SEU-LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:SEU-EMAIL@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://wa.me/55SEUNUMERO"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" /></a>
+</p>
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 Sobre mim
+
+- 💼 Desenvolvo sistemas de gestão, painéis administrativos e aplicativos para empresas
+- 🔧 Atualmente construindo o **Acionei**, plataforma que conecta clientes a oficinas e guinchos próximos
+- 🏥 Desenvolvo também um sistema para clínica de terapia, com integração ao Google Agenda
+- 🐳 Ambiente de trabalho: Linux (WSL/Ubuntu), Docker, VPS e deploy próprio
+- 📫 Aberto a projetos freelance — fale comigo pelos links acima
+
+---
+
+### 🛠️ Tecnologias
+
+<!-- Lista completa de ícones: https://github.com/tandpfun/skill-icons#icons-list -->
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,php,react,nodejs,docker,cloudflare,postman,git,linux,vscode&perline=7" />
+</p>
+
+---
+
+### 📌 Projetos em destaque
+
+| Projeto | Descrição | Stack |
+|---|---|---|
+| **Acionei** | Plataforma para encontrar oficinas e guinchos próximos, com pagamentos integrados | `stack aqui` |
+| **Clínica Terapia** | Agenda de consultas com integração ao Google Agenda | `stack aqui` |
+| **Evolux Prime** | Sistema web em produção — [evoluxprime.com.br](https://evoluxprime.com.br) | `stack aqui` |
+| **Controle de Estoque** | Sistema de estoque para loja de materiais de construção | `stack aqui` |
+
+---
+
+### 📊 Estatísticas
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Kauancarneiro&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kauancarneiro&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Kauancarneiro&theme=tokyonight&hide_border=true" />
+</p>
