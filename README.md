@@ -23,7 +23,7 @@
 
 <!-- Lista completa de ícones: https://github.com/tandpfun/skill-icons#icons-list -->
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,php,react,nodejs,docker,cloudflare,postman,git,linux,vscode&perline=7" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,php,react,vite,tailwind,bootstrap,nodejs,express,nestjs,prisma,postgres,mysql,redis,docker,nginx,cloudflare,postman,git,linux,vscode&perline=8" />
 </p>
 
 ---
@@ -32,11 +32,11 @@
 
 | Projeto | Descrição | Stack |
 |---|---|---|
-| **Acionei** | Plataforma para encontrar oficinas e guinchos próximos, com pagamentos integrados | `stack aqui` |
-| **Evolux Prime** | Sistema para clínicas de terapia, com agenda de consultas integrada ao Google Agenda — [evoluxprime.com.br](https://evoluxprime.com.br) | `stack aqui` |
-| **Automação de Leads** | Sistema que automatiza a captação e o acompanhamento de leads | `stack aqui` |
-| **Fotos Profissionais IA** | Gera fotos profissionais a partir de fotos comuns usando inteligência artificial | `stack aqui` |
-| **Controle de Estoque** | Sistema de estoque para loja de materiais de construção | `stack aqui` |
+| **Acionei** | Plataforma para encontrar oficinas e guinchos próximos: painel administrativo e API usada pelo app e pela landing page | `React` `TypeScript` `Vite` `Express` `PostgreSQL` `Docker` |
+| **Evolux Prime** | Sistema para clínicas de terapia com agenda integrada ao Google Agenda, segurança OWASP e conformidade com a LGPD — [evoluxprime.com.br](https://evoluxprime.com.br) | `React` `TypeScript` `Tailwind` `shadcn/ui` `Node.js` `Express` `Prisma` `PostgreSQL` `Redis` `JWT + 2FA` |
+| **Automação de Leads** | Sistema que automatiza a captação e o acompanhamento de leads (monorepo com API, worker, scheduler e painel) | `NestJS` `React` `Vite` `TypeScript` `Zod` `MariaDB` `Docker` |
+| **Fotos Profissionais IA** | Gera fotos profissionais a partir de fotos comuns usando inteligência artificial | `React` `TypeScript` `Tailwind` `shadcn/ui` `Express` `Prisma` `PostgreSQL` `Docker` `Caddy` |
+| **Controle de Estoque** | Sistema de estoque para loja de materiais de construção | `PHP` `MySQL` `JavaScript` `Bootstrap` `Nginx` `Docker` |
 
 ---
 
